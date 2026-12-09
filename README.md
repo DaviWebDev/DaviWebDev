@@ -8,8 +8,6 @@
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=62E6DE&center=true&vCenter=true&width=650&lines=;Construindo+interfaces+modernas+e+acess%C3%ADveis;Performance%2C+seguran%C3%A7a+e+boas+pr%C3%A1ticas" alt="Typing SVG" /></a>
 </p>
 
----
-
 ## 🛠️ Stack e ferramentas
 
 ### Front-end
